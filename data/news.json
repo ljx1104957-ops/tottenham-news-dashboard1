@@ -1,26 +1,202 @@
 {
-  "updated_at": "2026-12-09T10:48:10.506874+00:00",
+  "updated_at": "2026-12-10T14:00:25.044846+00:00",
   "count": 100,
   "items": [
     {
-      "id": "3825be37d0a8",
-      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie - ESPN",
+      "id": "afe7d7f40260",
+      "title": "英媒：麦迪逊缺席热刺公开训练，出战赫尔城成疑 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ISWk1RjJnd1ZtbmwtVW5vc1RJX05MZHBqblhESEN3b1ZldVYxYXZ4cUp1Yy02U0pTZjVKcENOV0JfZllmS2JFMnJNVWk0dHhtM3RmUk9yZw?oc=5",
+      "summary": "英媒：麦迪逊缺席热刺公开训练，出战赫尔城成疑&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-10T12:52:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "training",
+      "starred": false
+    },
+    {
+      "id": "f18328edd092",
+      "title": "官方：热刺主帅马丁-何当选11月女超最佳教练 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaUVd6VkdqWDZuTEZkWEpBQTdRcWNSX3Z0SGdmUnZIMjZMNkRNdnJFMHVTZEV3ZnBzVHAwdzRaZzlDT0dva1FlaGUtR1ZOVHJsQ1E4YUd0aw?oc=5",
+      "summary": "官方：热刺主帅马丁-何当选11月女超最佳教练&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-10T12:13:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "832b10c3af6b",
+      "title": "Five forgotten Premier League players who should make a move in January",
+      "link": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+      "summary": "Richarlison, Emile Smith Rowe, Rayan Aït-Nouri, Federico Chiesa and Alejandro Garnacho need to find pastures newBy WhoScoredRicharlison has spent most of this season frozen out of Tottenham’s first team after a summer standoff over a potential move. Roberto De Zerbi says he only wants “players who w",
+      "published": "2026-12-10T12:00:27+00:00",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "transfer",
+      "starred": false
+    },
+    {
+      "id": "ee4aa900ee7a",
+      "title": "热刺12月10日晚报：再见爱神 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02QlZGNFhSVVRLOFl6VTJuTHFvUlgwOElnNUxrWFEyUXB6Um9sb2R5TXRkMDJoeVpTOXRfd2tPVGVZdHJUZV9QQUdYZWhic0QwdTFEWXZRUQ?oc=5",
+      "summary": "热刺12月10日晚报：再见爱神&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-10T10:00:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "957660092476",
+      "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+      "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+      "summary": "The defender on life in France, at Bayern, his hopes of winning a 50th cap and coaching Monaco’s youth teamBy Get French Football NewsEric Dier has fond memories of the only time he has played in England since leaving Tottenham in 2024. It was for Bayern Munich, against Arsenal, in the Champions Lea",
+      "published": "2026-12-10T08:00:23+00:00",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "match",
+      "starred": false
+    },
+    {
+      "id": "aa45d27b8c7e",
+      "title": "The Hoddle of Coffee: Tottenham Hotspur News and Links for Thursday, December 10 - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONlZCMmtNa3Zmb18wYXFCcFdQY3N6WFRrT1BhUGs0dFpzQm5EWmZVV2xxZ1lDczlXeXkwVkJTQWRUdmktcDRyZ0lERW9ZQk44YjhibUdvdVc3UHlMU2ZsVVVjdzVVN0Q4a3cydXZCUXkxQUhMOG10LVB6bGJfU2U3ek0tQ25xckQtSV91TGwwd3VfUkZGRXBr?oc=5",
+      "summary": "The Hoddle of Coffee: Tottenham Hotspur News and Links for Thursday, December 10&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-10T07:30:00+00:00",
+      "source": "Google News EN",
+      "lang": "en",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "80bb530d23f0",
+      "title": "热刺盯上蒙扎14场14球前锋 吴贤揆转会生变_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wODBia3NIQ0JNQmJaaTZBSGp5ZHJUVzFDTjBBQXRRM2RZZDhEZDZ5cGM0dTZjVElOeHN3cXlPMHFDY1NGWDkxSUJkek5uUQ?oc=5",
+      "summary": "热刺盯上蒙扎14场14球前锋 吴贤揆转会生变_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-10T01:33:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "transfer",
+      "starred": false
+    },
+    {
+      "id": "8eda2e3089dc",
+      "title": "英超任命哈林顿执法赫尔城对热刺_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuSjctUFpFeTd4aHRrVWszVmh2NHd0OUpfTGNJWFVWR0N4SWt0VXRVZ3BXbU5MMHp0Y1pDRGRUQ2hrcjVKcGdQNFlHbHhQZw?oc=5",
+      "summary": "英超任命哈林顿执法赫尔城对热刺_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-10T00:17:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "match",
+      "starred": false
+    },
+    {
+      "id": "ff2666f5efb8",
+      "title": "Transfer rumors, news: Ollie Watkins to make Premier League return? - ESPN",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5",
-      "summary": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie&nbsp;&nbsp;ESPN",
-      "published": "2026-12-09T08:31:00+00:00",
+      "summary": "Transfer rumors, news: Ollie Watkins to make Premier League return?&nbsp;&nbsp;ESPN",
+      "published": "2026-12-09T22:26:00+00:00",
       "source": "Transfer News",
       "lang": "en",
       "category": "transfer",
       "starred": false
     },
     {
-      "id": "3a37553e0feb",
-      "title": "The Hoddle of Coffee: Tottenham Hotspur News and Links for Wednesday, December 9 - Cartilage Free Captain",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzMwX2ZSTXlYMHJ6b3VHYnBlTXI3TE1QUXdVSzhvZnZmMmlQc1k2Vnd6N3JrdGtFVEN0RU1VNDR6bW9NbEctMGRYbUtYWm96VWRoZHJkdmdaQ1U2ZGlQanhYLWNiVlI4N0JHLXVvaDc4cTcwNGx2NHZwUEE5aTJXS2xXUF9XbnNBQ1U0bmFpcTZYaDB4YmlxV0E4RnVUZFJ3dTV2WHVvalFJd0VoVzF2c0FUaTJIaW9MTGJlak1aRHpJQlF1Q3FyY25oMVBhdEtlTERYM1lCSkpITkk?oc=5",
-      "summary": "The Hoddle of Coffee: Tottenham Hotspur News and Links for Wednesday, December 9&nbsp;&nbsp;Cartilage Free Captain",
-      "published": "2026-12-09T07:30:00+00:00",
-      "source": "Google News EN",
+      "id": "d7f344424ec1",
+      "title": "贝里瓦尔或首发，热刺挑战赫尔城主场不败_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04N1dpVDB5VnJtbGRaSV84cGlTOTE3Zk9JZWJDSzFjVV9CZ2tJUXRPeUZMNE9YNW5Rc05MT2p6bnlqNzZBaHVHZlEyYk9WUQ?oc=5",
+      "summary": "贝里瓦尔或首发，热刺挑战赫尔城主场不败_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T21:02:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "169bd04e26c7",
+      "title": "热刺考察特雷索尔迪 欧冠对利物浦表现引疑虑_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oMzBNaXA0Nldfb2d6bExPazFlamQxTkEzS3JlNG51ME1kODNObUlaNXJZUTNZdVUxTHQ3ZkNrNUFMcWVndWlaYmtPYW9RUQ?oc=5",
+      "summary": "热刺考察特雷索尔迪 欧冠对利物浦表现引疑虑_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T19:18:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "15a0693ac9db",
+      "title": "英媒：热刺考察特雷索尔迪，球员欧冠战利物浦表现引质疑 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aOERaX3VnTnVpdGdYTXY2N2x3M3NnVXY3cGJNcHNfeF9JYWN6a0xlR1hkU1JmR0toVktDSXNkbU9kdW9FWVNYZzVWZlpib1U5bE5zV1ZSRQ?oc=5",
+      "summary": "英媒：热刺考察特雷索尔迪，球员欧冠战利物浦表现引质疑&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T18:11:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "502bfa97ebb7",
+      "title": "热刺官方祝福埃里克森：享受退役后的生活吧，克里斯蒂安🤍 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sc1lya1RDaUZQU3c5N0ZGWE56TjlhaWVnSTRTMWEzSXROS2NXVmhHcS03RmVqRnk0T2NMMFBrMlE5X0tKQUM3aldLYWpxTXkyYzgxNlRQWQ?oc=5",
+      "summary": "热刺官方祝福埃里克森：享受退役后的生活吧，克里斯蒂安🤍&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T12:48:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "25bee6612562",
+      "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+      "link": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+      "summary": "Former Spurs and Manchester United midfielder retires‘It’s my own decision. No doctor has told me to stop’Christian Eriksen, the former Tottenham and Manchester United midfielder, has announced his retirement from football at the age of 34.The midfielder, who made 151 appearances for Denmark, collap",
+      "published": "2026-12-09T12:38:52+00:00",
+      "source": "The Guardian",
       "lang": "en",
+      "category": "match",
+      "starred": false
+    },
+    {
+      "id": "70dd4ab6727d",
+      "title": "热刺计划未来几月与麦迪逊续约_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HNUdTM1VLODl0WW5ZdFZ1cndzNFhDTHcxMzNpVGt2ZXhIZkx1ZHJFaEdaLVc2eF9fems0MGJfVkJKR0J2UGgtbndqSHQ3dw?oc=5",
+      "summary": "热刺计划未来几月与麦迪逊续约_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T08:35:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "871f47cd3438",
+      "title": "曼联关注热刺左后卫乌多吉，多队竞逐_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9keF8wbzVRcHE1aS1oOGdVek1abXZBWkFkTTdyZ0pZa1JleVo5NlhNV2l6b3hTS0djQ1pHMUNhU0NueEhrX1I2QVlkUW9Ddw?oc=5",
+      "summary": "曼联关注热刺左后卫乌多吉，多队竞逐_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-09T08:20:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "b86c19b34dce",
+      "title": "4 Tottenham transfers that can happen in January as 168-goal star puts Spurs on red alert - Football London",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk5MU25NNC1zUm1OMk9CNzNCV2Q1YW9YTW01VmRpUjN1ZjU3Z2kxbENTNzJPU1lNV1lLcTNlVm4wblJYdmtvQUM1bzhKLW1hTnd0b1RjcnM4SVlPS2JESjA1WDREdVRNel9XQzRrN3VyemwzVkVsZ3JzQTQtNXBtRFVLUldYTjVSNVpFWGpBVzYyc0pKYWU2UzVLaEhIekUwY19IcmI0ZkMxZC05SlNvTNIBtgFBVV95cUxQa3FNazlCT1ExZVFEcXIzN3NFWEI2WWM2NkExVHc2aEZfVF9pVVdQQm1HMUNTNjVmUU5Jdlp4NTRtWnpGcy1xRk40T05tVlR0cWwyUFNmcE5NXzBaVDc1Y3Z1dW4xT2hKaUNGdjJQcGtvUlU1Y0dRdHpVNDFycWk3cWJrV3p2ZXo1QURuNnRlRFFUdWVvOEl2OUxUNWlLYklWTHFKYkhIVjdmY1hIM3VTR0hoZkVCUQ?oc=5",
+      "summary": "4 Tottenham transfers that can happen in January as 168-goal star puts Spurs on red alert&nbsp;&nbsp;Football London",
+      "published": "2026-12-09T06:09:40+00:00",
+      "source": "Transfer News",
+      "lang": "en",
+      "category": "transfer",
+      "starred": false
+    },
+    {
+      "id": "8f2801198744",
+      "title": "热刺领跑争夺蒙扎前锋瓦雷拉_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44VDRYbVd3QUFCclI4M25pSVNyTkhzbUQtUGlPajBCdW9MWF9nQVpGMlV1cjFNLTRud0NxRFRlZkV5eFZ1NFZXMHJyVDRwUQ?oc=5",
+      "summary": "热刺领跑争夺蒙扎前锋瓦雷拉_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-08T23:48:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
       "category": "general",
       "starred": false
     },
@@ -58,6 +234,17 @@
       "starred": false
     },
     {
+      "id": "3220dc250f8b",
+      "title": "英媒：热刺等多队有意伯恩茅斯前锋埃万尼尔松 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PVVNYT05zX3kzcXpiRmo4Q2lQYnNYUHY1Ym1MT3phN1NraTAwTGEyVFRJV2ZOOEhsTThnejFybXUxX0ZVNE1YaXlwT25iY2d4eVEwWVRiRQ?oc=5",
+      "summary": "英媒：热刺等多队有意伯恩茅斯前锋埃万尼尔松&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-08T18:10:00+00:00",
+      "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
       "id": "0a1e3619881a",
       "title": "英媒：热刺对麦迪逊依赖严重，需要另一个孙兴慜 - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiUGtnMmJ1WERSVVJXWjJLaC1Ia3ZlcUlZZkhRLUU5aU00alh5VU9NWkItREluUGZfWDlBS09BVThZbGcydHRYbk5PQkZiUURZWWN1MDNUNA?oc=5",
@@ -91,33 +278,11 @@
       "starred": false
     },
     {
-      "id": "dab09e59a917",
-      "title": "曼联无意理查利森，富勒姆等三队有意_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43SGNBZ05PUEdoX2JnNXpob055S1JPeHJkcmhya2NkUjJlRlhTTkU0bWx5MVNKSE1oZFp0ZzY1bjRVa2JjbGhaYjlPUG1fQQ?oc=5",
-      "summary": "曼联无意理查利森，富勒姆等三队有意_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-08T11:35:00+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
       "id": "491c2b6a2f4d",
       "title": "阿媒：马尔穆什领衔热刺一月清洗名单 - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zWjcyWHdSYktLcVBXX2s3dklUbWF1WWJIX1M2RVppMjUxbjdZZXV2RkRlQWFfWXVnSzlIbTc1U3JweVhQLVNyRUhGTUdYVEl0ZXk3OVMxZw?oc=5",
       "summary": "阿媒：马尔穆什领衔热刺一月清洗名单&nbsp;&nbsp;懂球帝",
       "published": "2026-12-08T08:00:00+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "77a8ad5e65d7",
-      "title": "热刺关注中国17岁前锋赵松源 多队竞逐_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPN01hcXdKd2RzRURMUEpZMHJKc3ZyaTg3MXdET1FyM2N2STFQbXBnNVdqSkVnSGJ2N1VvUm54Z091RE5WV0RheWRTYXRpdw?oc=5",
-      "summary": "热刺关注中国17岁前锋赵松源 多队竞逐_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-08T02:33:00+00:00",
       "source": "转会动态",
       "lang": "zh",
       "category": "general",
@@ -146,47 +311,36 @@
       "starred": false
     },
     {
-      "id": "90ad68944cc6",
-      "title": "埃弗顿有意签下热刺后卫乌多吉_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xRzA2eXQyY0NEYmxZX0RuVjZTeU1lM0otRWtyY1dtQlB4OFdKVVc5NUY0ZDJYb0pTOFNGN1JuS2EtLUt5NWZQTjhaZjBnUQ?oc=5",
-      "summary": "埃弗顿有意签下热刺后卫乌多吉_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T20:47:00+00:00",
+      "id": "80b3542ca89b",
+      "title": "Opta预测热刺将排名第十，雷德克纳普不认同_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBudnI0Qk5jdDdDbk0yMEtzWV9MVGpxUlM2RzNENlVZZnA1RTFUOGRNZFVOems5dnAxdGdFd0wtN1UwYzFBVkRwRzl3Mklldw?oc=5",
+      "summary": "Opta预测热刺将排名第十，雷德克纳普不认同_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-07T18:03:00+00:00",
       "source": "转会动态",
       "lang": "zh",
       "category": "general",
       "starred": false
     },
     {
-      "id": "8a453b6c3c6e",
-      "title": "赫尔城vs托特纳姆热刺赛前前瞻与统计数据_首发伤停_优劣势分析_12月15日英超赫尔城对托特纳姆热刺历史交锋 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQ0Z5YTc2N3R4TlFxN01IR2ppb3IwSUdIYl9wQ2xPNWFiRXNvMXdsNk9QVGF2U3JZSmVvYm5ST3ZNakNvZ2h0WGY5RUJFd2c5RFY0bnR5bTdjRVNMU3c?oc=5",
-      "summary": "赫尔城vs托特纳姆热刺赛前前瞻与统计数据_首发伤停_优劣势分析_12月15日英超赫尔城对托特纳姆热刺历史交锋&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T20:22:50+00:00",
+      "id": "aa9774b7887c",
+      "title": "Andy Robertson is making Tottenham's Destiny Udogie decision even easier - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmotNjJ1Mk81STlwd3hGdUtraE9rMl90Zng3czdRbGRZcXc5NE1Qb0FYTWYwYWpYNnkyQjE1a1pkYS1XcGRxdjJRUlZzTlJMQWFCRS1uNG9YUTNtUUdNTTctdlZIV2pRbmxVbVhHZGJNMHlLQkxacXJ6U3BtaWdQdTYxeXJ6dERMejBQdS1ud3FIalpOb294V3RSaHA?oc=5",
+      "summary": "Andy Robertson is making Tottenham's Destiny Udogie decision even easier&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-07T17:05:00+00:00",
+      "source": "Transfer News",
+      "lang": "en",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "a45d743a259a",
+      "title": "雷德克纳普：热刺本赛季应争英超前六_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DSDR5ZS1hWVhBQTF2RnJJRFFKcXhaMW9tS2FIUmNzQzlBNXVUcUNTSUUzaFVRMFdzdXk2MzFiNzU2NTVCMV93MXRNM3lsdw?oc=5",
+      "summary": "雷德克纳普：热刺本赛季应争英超前六_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-07T13:50:00+00:00",
       "source": "Google News 中文",
       "lang": "zh",
       "category": "match",
-      "starred": false
-    },
-    {
-      "id": "a589ebfbc06d",
-      "title": "阿森纳近五年五访热刺4胜1平 热刺2022年后未胜_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aTTNmek41X2JrOGR5bFU2ajZ4TEZBU3dIdEpCb2xDNGFPYzg2Y0c2S21YbTBnQTV1TnNCN0psVGs5cVJLRnJXVXEwdkcxdw?oc=5",
-      "summary": "阿森纳近五年五访热刺4胜1平 热刺2022年后未胜_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T17:06:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "15df3eaa8743",
-      "title": "热刺官方：库杜斯当选北伦敦德比队内最佳球员 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JRjQ4b0ZmUXJUaERHbFdDYWQxQ2tleExacUUxZmNJejV6RkNNRml4Qnduc012ZGdSd09vMjJ0aFAweEdNbWlwM2NNcFU5QWV3NVlCX3F6TQ?oc=5",
-      "summary": "热刺官方：库杜斯当选北伦敦德比队内最佳球员&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T15:31:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
       "starred": false
     },
     {
@@ -201,22 +355,22 @@
       "starred": false
     },
     {
-      "id": "365a00667ab1",
-      "title": "库杜斯：热刺从不退缩，球迷的支持给我们额外能量 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tWVZBTXZoM2NIOU1QQUgxeGcwZF9ES0VkNm5YWVZkT2x6ZzJGR3NhNUtLcjdJOUI5eDZMUXJnNUo5bFV6VEtZWmJ3Ti0tUFhUVThCbkZDQQ?oc=5",
-      "summary": "库杜斯：热刺从不退缩，球迷的支持给我们额外能量&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T10:48:00+00:00",
+      "id": "a7a073721bb0",
+      "title": "[天下足球]加布里埃尔破门 阿森纳战平热刺 - CCTV节目官网",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdGlvWTdmandqQTZlRjFLRlFQOGE5VFNhYWNscGlyN2lMellIbkl0eWdRZEcxVnZFTVpWR1FsQ2NVMi11ZEpGYU9oeFRwS3doamRwYWFfR29sR1Qwb1NXWkFTR0pmeEM0MjhTdTdTdks5TVBRNWc?oc=5",
+      "summary": "[天下足球]加布里埃尔破门 阿森纳战平热刺&nbsp;&nbsp;CCTV节目官网",
+      "published": "2026-12-07T10:42:57+00:00",
       "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
       "starred": false
     },
     {
-      "id": "a7a073721bb0",
-      "title": "[天下足球]加布里埃尔破门 阿森纳战平热刺 - CCTV节目官网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdGlvWTdmandqQTZlRjFLRlFQOGE5VFNhYWNscGlyN2lMellIbkl0eWdRZEcxVnZFTVpWR1FsQ2NVMi11ZEpGYU9oeFRwS3doamRwYWFfR29sR1Qwb1NXWkFTR0pmeEM0MjhTdTdTdks5TVBRNWc?oc=5",
-      "summary": "[天下足球]加布里埃尔破门 阿森纳战平热刺&nbsp;&nbsp;CCTV节目官网",
-      "published": "2026-12-07T10:42:57+00:00",
+      "id": "03c6ca1f0bae",
+      "title": "阿森纳1-1热刺仍居首 利物浦0-3切尔西_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xQVczZUFaVVlSam81SkNkVlY2S053djh2ZjJ6U2lUWWRXa0hWRVVaV3ZYVHB3OGlDTDBsOGR5S2s0bUdKWUVSOUc1S0VjQQ?oc=5",
+      "summary": "阿森纳1-1热刺仍居首 利物浦0-3切尔西_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-07T09:04:00+00:00",
       "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
@@ -234,22 +388,33 @@
       "starred": false
     },
     {
-      "id": "66a214d7ef10",
-      "title": "热刺前6轮英超难求一胜，近8场联赛拿下5胜+4次零封 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tVmpDRFBINTVYNmh5OE1rMnhsVjRuMXVxT0dMSW1ITmtsSnlkUE12elJGVFFMbWlVNlFET0h5OTc2WXBhX0N5c1RNa0xTaENhM3ZsSlFmWQ?oc=5",
-      "summary": "热刺前6轮英超难求一胜，近8场联赛拿下5胜+4次零封&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-07T03:33:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
+      "id": "01f624e946be",
+      "title": "Gabriel Cancels Mohammed Kudus Stunner as Tottenham Hotspur and Arsenal Draw 1-1: how 11 outlets framed it - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS3FCNGR6emFIeHZ3bW1VYnZ5LTlGVlZUeEVGYmRtTHpWRnZaV2dXWXRlT3FYSlJUX3V0RnVFdlU4NVZJazlIbXQwREN3SkwwUmxfZGNocW5PZDhJVVJxN2s1cWFjS2ZWeUlLQzk0UW1VdGR1RDR3ekRCZWRGVnliN0NfeC0yLW0wM3lLRG5qN1RFb1ZhZHF5N1p2UHVlYmpzQ0dsVnZ2MVdNbFVKU2tGMDdPa3ZpUjVEdzB1SVMwRUxVUVpwLTJoV1Y3aXZCV29hU1lBR2JWOWh2NmdJX1RDV0MwdUw2Sk1sV0E?oc=5",
+      "summary": "Gabriel Cancels Mohammed Kudus Stunner as Tottenham Hotspur and Arsenal Draw 1-1: how 11 outlets framed it&nbsp;&nbsp;NewsCord",
+      "published": "2026-12-07T05:21:11+00:00",
+      "source": "Google News EN",
+      "lang": "en",
       "category": "match",
       "starred": false
     },
     {
-      "id": "a9d0343facf3",
-      "title": "客战热刺遭遇五连和 阿申纳英超仍以四分领跑 - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83enVONm1rWWo1V3Q1OFczVG11NFpaZUp0dDhIdjVXVTRELWhuRm9Od2lkdnFYZHRxRW00VnMxak80ZnlKbEJwSG05M0JQOVNYN2p3bENpMHBlSE04UExod1BaNzhDTHlwclJvNg?oc=5",
-      "summary": "客战热刺遭遇五连和 阿申纳英超仍以四分领跑&nbsp;&nbsp;联合早报",
-      "published": "2026-12-07T01:42:51+00:00",
+      "id": "bceb16d4a906",
+      "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUtjeWxoS3J5ZjZETUVPQXhHOVpLOUg1OFVMekFRd3lmTGJnZTVENXZmdERvRXFjUk4tRlp4eW9TV1ZJTnIyVFpLUFdkdjZZRUJGTkZwalU4bW8tRlpON1RXYmgxWjdsWWYwTy1SS09wNmw3UXJPMzhaMS0xZzI2ZzdFaXhkUERxVHEyZnJ0Y3BzbkU2eW1taEdEbHVSaHQxckVTZmJJQUN6SzVqTzVwTlpOY0Z2OUk?oc=5",
+      "summary": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay&nbsp;&nbsp;The Guardian",
+      "published": "2026-12-07T02:30:00+00:00",
+      "source": "Google News EN",
+      "lang": "en",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "7cebc1f66bea",
+      "title": "热刺外租小将阿克哈姆里奇和唐利足总杯进球_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCMDhvTW5nQ3luZi13bThrY1VPVHJYZ2hGU2xnYTZJeWkwZ1BtdGpfLUtPSGxUdlJTanJCZWhSUDg5aVlXTnZNdWh4QjFQQQ?oc=5",
+      "summary": "热刺外租小将阿克哈姆里奇和唐利足总杯进球_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-07T00:32:00+00:00",
       "source": "Google News 中文",
       "lang": "zh",
       "category": "match",
@@ -264,28 +429,6 @@
       "source": "转会动态",
       "lang": "zh",
       "category": "general",
-      "starred": false
-    },
-    {
-      "id": "47bb248bca1e",
-      "title": "墨菲：热刺展现水准 有望冲击欧冠席位_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oWTlUamtndVBqMm5BQ1FiNHcyOWE2MUdPdkhBVHJXQjNkay1KOWQxbVljSkFUSTFEWlRQTE4tVmtEYks3YjlNWG1xV01Mdw?oc=5",
-      "summary": "墨菲：热刺展现水准 有望冲击欧冠席位_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T23:47:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "95ca3dd5b60e",
-      "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay",
-      "link": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta",
-      "summary": "Tottenham’s sparkling teenager outshone attacking counterpart Max Dowman in a team full of ambition against the champions of cautionFive in five, count ’em. Here he comes, Mikel “High Noon” Arteta. More draws than John Wayne. At the end of this engrossing, often slightly mannered, north London derby",
-      "published": "2026-12-06T21:36:37+00:00",
-      "source": "The Guardian",
-      "lang": "en",
-      "category": "match",
       "starred": false
     },
     {
@@ -311,39 +454,6 @@
       "starred": false
     },
     {
-      "id": "85ee72c38bbf",
-      "title": "Tottenham Hotspur vs Arsenal player ratings: Bentancur, Gabriel star in proper scrap - NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmwzQVAwLUxuNTdJdERqeUVIZmFXMXdVblIwdDJZS2o1NGFkMFAzeC0wM3YxY2FIY1g4b0JxYUtxSjdBcEFhQmJsUjkyRWRXck1GbzRvX2RWWFhFLXVDVjc0ZnI3TlpVTnhrX0Fva1dmRFNxX0lzZ05wUy1kdEZCN2RPQVpqS05PVF9QMlVXOE5wME8yYkFrYnJuVDdpWVZ2TFBTNUszTUZNZFN5VnBHM291b3JzQmNncXNwMw?oc=5",
-      "summary": "Tottenham Hotspur vs Arsenal player ratings: Bentancur, Gabriel star in proper scrap&nbsp;&nbsp;NBC Sports",
-      "published": "2026-12-06T21:20:04+00:00",
-      "source": "Google News EN",
-      "lang": "en",
-      "category": "match",
-      "starred": false
-    },
-    {
-      "id": "dee76006c1ef",
-      "title": "波罗两中框难破咒 热刺德比九场不胜_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY3luRHdDRUJwaDRyNnBMUjh4dHNrcFZKbGpaQ2gwMDBhbHl6Y0l4alQwZmhaQlBUcGxkZTd1WEMxWUJfM1FmR1dXWkUyUQ?oc=5",
-      "summary": "波罗两中框难破咒 热刺德比九场不胜_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T21:19:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "b8fa46b69dcb",
-      "title": "德泽尔比：我们是热刺，不能只满足于中游 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YeE5FdFpMakRMR2RvckxKVjZBOWpabF92bnhiME40ak9EQlRfMzRuZG43dWJNYVBVdGlaN1ZXaGRXZTl2VjAxel9uMm52WXN5MWlFWVpuOA?oc=5",
-      "summary": "德泽尔比：我们是热刺，不能只满足于中游&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T21:07:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
       "id": "bdd1bd43df83",
       "title": "De Zerbi apologises to ‘good guy’ Mikel Arteta for celebration after Kudus goal",
       "link": "https://www.theguardian.com/football/2026/dec/06/de-zerbi-apologises-to-good-guy-mikel-arteta-for-celebration-after-kudus-goal",
@@ -360,31 +470,9 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rdXYtd196Z3lOSlhXckFnYXRLVUhGOTRkYm5EVmotTV9kMGFBOFdTOHFEZWVKcHByUHZ0dVhRTnRJRUZxMEdfVW1zaEx4QQ?oc=5",
       "summary": "热刺主场迎战阿森纳 2022年5月后未胜_足球新闻&nbsp;&nbsp;懂球帝",
       "published": "2026-12-06T20:33:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "a97f844a8f96",
-      "title": "阿森纳5-4热刺：皮雷制胜九球北伦敦德比_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54bEtxMXFBWWtIelRnTjJDSFloUVF0bHloak91Zlg1TXQ5NDRMcDJqTm12TzN1V1N5YXIzWU45MVlyWERCRm5YZDdIWTdJUQ?oc=5",
-      "summary": "阿森纳5-4热刺：皮雷制胜九球北伦敦德比_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T20:33:00+00:00",
       "source": "转会动态",
       "lang": "zh",
       "category": "general",
-      "starred": false
-    },
-    {
-      "id": "43e871cea2a8",
-      "title": "Arteta staying positive as Arsenal draw streak extends at Spurs - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnZOaTh6UndWbzgxWXBERFItS1FDMlhmYkRnZ2FERUY1WVVQQTU0QTBGMWNkSTJmYk54MEhxeGZFRk5VN09mZThCVUFaalFjT2NsVGVUcElqbXFrNE96WElqSjBGX2ZuMWNmNVNIMkJtcUtPaE1iNDdJa2pPZEV1S2dhTXpFRGtubUNoUGdxdXBYc1lXM1dRY2FSbVlVa0tGMXFQYg?oc=5",
-      "summary": "Arteta staying positive as Arsenal draw streak extends at Spurs&nbsp;&nbsp;Reuters",
-      "published": "2026-12-06T20:03:36+00:00",
-      "source": "Google News EN",
-      "lang": "en",
-      "category": "match",
       "starred": false
     },
     {
@@ -410,10 +498,10 @@
       "starred": false
     },
     {
-      "id": "696286386a31",
-      "title": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw - Cartilage Free Captain",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnhqQmo1eVRSYlRXQTVfN3VseXZxZGJKNEE0SEN2by16Zl8zSWtPdTRmc3Q4Q2hDc3pzWEZzQkJERXo2MXU3ZFhaV0JOdFQ4RlJrMWtzTFc3dFB0al9Cd0pwZVFCQmZSNVBaQ1hMNzdTdHVEUjFKYVZQd2VSMTNqT2w0RF90SklnUmRDZlVNT2FnRU0wRWs0al9GY190XzZrZ0FsWFhuMmFHMlJWWjF1Q3JVOVNyNEtwMHpiS3R5eXdndHpGSXd3OV9lTnVZemw3M1F4REVNZmRmQnpIVG5VSno1WURNRVE0cnc?oc=5",
-      "summary": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw&nbsp;&nbsp;Cartilage Free Captain",
+      "id": "c5bd8b85e0a5",
+      "title": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGJTTzE0ZVZKTmhuQVdmYzA3NEt3LXlRR1pxa1lSTHhSLUp1ZGFkb0ZPUEVUVURteFJ1OHRZcjZCZnBNTWVvNEc1QVZiZXo1ZFlOclFSZDlrcjNtVzNRZVV6RzJPSGxpT2J3VzJBN1o0S3FVamM5MmRNeEs5Ri04d0RtQ2lZemhEVUtQYkR3?oc=5",
+      "summary": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw&nbsp;&nbsp;Yahoo Sports",
       "published": "2026-12-06T18:38:53+00:00",
       "source": "Google News EN",
       "lang": "en",
@@ -454,6 +542,17 @@
       "starred": false
     },
     {
+      "id": "021b89208259",
+      "title": "Tottenham Hotspur 1-1 Arsenal: Kudus scores stunner as Spurs end derby winless run - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlhKOVdrZDBwZmJubTdiMlZwbk5fVnRvVmZsTVVLRjYwRjhaTzgxbkFMU2lsTDA1dkk5OHgzbS04QmdNemxHWVpPRkFoN2FQZXVHTkREUFRva0dIR3JGTEVWYU1tRFRVTlRTNEhvUlpVb0E2djNySDAydEx2d2l0VUg5VktRS3dJX1JONzZ3?oc=5",
+      "summary": "Tottenham Hotspur 1-1 Arsenal: Kudus scores stunner as Spurs end derby winless run&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-06T18:28:00+00:00",
+      "source": "Google News EN",
+      "lang": "en",
+      "category": "match",
+      "starred": false
+    },
+    {
       "id": "ab533a17d81b",
       "title": "Report: Tottenham Hotspur 1-1 Arsenal - Arsenal.com",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5",
@@ -465,32 +564,10 @@
       "starred": false
     },
     {
-      "id": "f7e69a549628",
-      "title": "剑南春丨热刺1-1阿森纳，库杜斯绝妙侧勾，加布里埃尔头球救主 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkaExFb0JmMV9xNFhwTjdOMjk2ZWlHOV9pdnd4dnhyb2trOUlybFctQnBTNGx6aklOLUZBZ01icmpSOExHamtCM2pPYl8wY0ZYWWJadXFn?oc=5",
-      "summary": "剑南春丨热刺1-1阿森纳，库杜斯绝妙侧勾，加布里埃尔头球救主&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T18:21:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
       "id": "84ec91196062",
       "title": "托特纳姆热刺vs阿森纳 1-1赛果回放_英超全场录像集锦与技术统计 - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94Zl81dzRhRzUyc2lseUI5REVRU001QWJNMW1CVURodS13OWRBRmRKYlc1QW9OMzZqQjZfNU95WENkXzI1WFQxSmJaWHdvdXc?oc=5",
       "summary": "托特纳姆热刺vs阿森纳 1-1赛果回放_英超全场录像集锦与技术统计&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T16:30:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "match",
-      "starred": false
-    },
-    {
-      "id": "36087e8b2474",
-      "title": "周日016 英超 托特纳姆热刺 1-1 阿森纳：竞彩开出平局（赔率3.28） - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sLURFMHJkelRhUXQyUGdJNThQZ0E1TE9JbHd6OUJ0clNQWnF6WGhEM3NMcnNLMnpaTzhlU1pOb1Ntc2o0MzM1bWh4WC1yTnN5blE?oc=5",
-      "summary": "周日016 英超 托特纳姆热刺 1-1 阿森纳：竞彩开出平局（赔率3.28）&nbsp;&nbsp;懂球帝",
       "published": "2026-12-06T16:30:00+00:00",
       "source": "Google News 中文",
       "lang": "zh",
@@ -509,22 +586,22 @@
       "starred": false
     },
     {
-      "id": "bd0115a2e827",
-      "title": "Confirmed line-ups: Spurs vs Arsenal - Tottenham Hotspur",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaV9VMnVrc0ZqVEN2bTkzd2hqZ0hFQ1hDOVRJZDBhYWplZjdDRnZQWWtKQWV4clNCXzVhNldkOURLTDdMQTVsczlGUzhoUTZicHlMbmdlVXRHclZlQXhfbk5xY1NodWp3NEIyZWE2YnpQQWRpRmxNcFBOdkZtal9leVV6YllxY0dKdUlQaDJYSy1Va051MldVS2RscEVJd3BVZVZObFBTWGVmcFN4MEI4?oc=5",
-      "summary": "Confirmed line-ups: Spurs vs Arsenal&nbsp;&nbsp;Tottenham Hotspur",
-      "published": "2026-12-06T14:56:13+00:00",
+      "id": "276e107d106d",
+      "title": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJWN2RxVy1TZkdmeXFEUnk4aWJzZ2xuUkhYQUdncnk5cW9uQk9LTGc5QVdPQ3hZSVUwN3Z3a0tNdmtySkFOaWp1eTZLQ3BtLUxNX0g2T0pBSFV6ZzNVWU8ydnN1NC1qeGoxVFJheTZab2RPY2RkVkRhc3ZCU3YwUnBqd3FabktQME1mNmxJdVZPVzA?oc=5",
+      "summary": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-06T13:30:00+00:00",
       "source": "Google News EN",
       "lang": "en",
       "category": "match",
       "starred": false
     },
     {
-      "id": "276e107d106d",
-      "title": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJWN2RxVy1TZkdmeXFEUnk4aWJzZ2xuUkhYQUdncnk5cW9uQk9LTGc5QVdPQ3hZSVUwN3Z3a0tNdmtySkFOaWp1eTZLQ3BtLUxNX0g2T0pBSFV6ZzNVWU8ydnN1NC1qeGoxVFJheTZab2RPY2RkVkRhc3ZCU3YwUnBqd3FabktQME1mNmxJdVZPVzA?oc=5",
-      "summary": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online&nbsp;&nbsp;Yahoo Sports",
-      "published": "2026-12-06T13:30:00+00:00",
+      "id": "c4095b936fa4",
+      "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEhjWDNnU0FuZU1VR1hYY1J3TVNJaTVLMDNkRTlIRmtuZ3pfRHVxMFhZQzBLcG8zclhGdzA4Smp4aVU3anNvT1BQSHREbnhTM1dpOWpaa2EycUZiM0psMEJqWF9GMHYzT0w4Z1BPdnZzZFhqel8tU3ZtcDAzcWFrLUYwcTRFSERlT3M3azV6WUVCZnJC?oc=5",
+      "summary": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-06T13:19:00+00:00",
       "source": "Google News EN",
       "lang": "en",
       "category": "match",
@@ -542,50 +619,6 @@
       "starred": false
     },
     {
-      "id": "4f7d5af69ed6",
-      "title": "前热刺球探：利物浦放走罗伯逊时机合适_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wNVRSSG40TEZhWVFjeVZkY01IUnVDZ1BvSksyaHU5QTJsMXVzdDN6c0lGQmxxeW11WmpJNVRKT2g4eFdTeVRGTF9zZVJfUQ?oc=5",
-      "summary": "前热刺球探：利物浦放走罗伯逊时机合适_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T09:34:00+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "f66fdd92b72c",
-      "title": "丹尼·罗斯首秀世界波，热刺2-1胜阿森纳_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsQmg3NnhadzZ2WDVVUGtJVzJwb2hvOE8tUk9XWk5RSTZJX3k1ZHdLYUVwZ05Sd1VSeHJRQld6TjNob1JpaVhoZXJ0dUFCdw?oc=5",
-      "summary": "丹尼·罗斯首秀世界波，热刺2-1胜阿森纳_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T08:50:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "60666ed43949",
-      "title": "前埃弗顿CEO批朗格：热刺50m放走武什科维奇_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMmdqR04tOUh6VFVpQ2Myc0ZjMDk2c3A3N3NxY29xc3l1ZVRIOVBRUXY0QllrV2p3d19QQzkxQmhpQjZKb2YxX0NMNnkxdw?oc=5",
-      "summary": "前埃弗顿CEO批朗格：热刺50m放走武什科维奇_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-06T08:20:00+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "9cdc8d8f175a",
-      "title": "De Zerbi has rebuilt Tottenham. They are different, better and reassuringly dull - The Athletic - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlpVSTBnby05Q0poVFg3SFhoeHZtLWtaUHQzVkNrR1RJcURIR09GaG1sQXE2VjdXLVBKa2FCcnctWmNiYU1tb1hCbURoaHhSY0o0aEZYSURCc3piUEhoTG9vSWJCcWN3UkFMOHhTODJhc2IwbGJqbnNicmJpMmVscGlfR3dpeFl2RFdrZm5uTnMtZENZZlVSaEl2THZpU0xLbUVB?oc=5",
-      "summary": "De Zerbi has rebuilt Tottenham. They are different, better and reassuringly dull - The Athletic&nbsp;&nbsp;The New York Times",
-      "published": "2026-12-06T08:00:00+00:00",
-      "source": "Google News EN",
-      "lang": "en",
-      "category": "general",
-      "starred": false
-    },
-    {
       "id": "a990546d3334",
       "title": "How to watch Tottenham Hotspur v Arsenal live on TV - Arsenal.com",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzFfOFVFQkFudVZLT3RQNzVTOUFTSWNCRFZkejUxSGg3cEdtRjFUT05NbDdRTnYyTkJEREVzRUYyTDhfV3ZXN0lEaHE2TXRITVV6MG1FdW41eTJtbW5GOWtYbm9zSHlNZVJ1TGJNbDU1RWlPd2FBa3ZlV3ZpYVdVWWxENU9vRWVGMzEtei10MUtHQnV5VEF0OA?oc=5",
@@ -594,6 +627,28 @@
       "source": "Google News EN",
       "lang": "en",
       "category": "match",
+      "starred": false
+    },
+    {
+      "id": "20f5dfbb8f1e",
+      "title": "Manchester United's True Stance On Signing Richarlison is Terrible News for Tottenham - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDRUWVExNlRaOGNUTFNfNDRGNWRScXdiZy12TXJScE9oczdSNEF6QTdDazZ6N19BVTZhY3VNLWlqaVhSdHllRERnY0RTTDJPazU5T0hXWjhJN3A5eWlQd1NIbl8weFplc1pNdTdmZEZaM2VBYmg4dkY3eTRQcllIMHFxc2NjalVJLVMtWE5ZZENxVnJhUjhkZDN3?oc=5",
+      "summary": "Manchester United's True Stance On Signing Richarlison is Terrible News for Tottenham&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-05T21:45:13+00:00",
+      "source": "Transfer News",
+      "lang": "en",
+      "category": "transfer",
+      "starred": false
+    },
+    {
+      "id": "282711a4ebc4",
+      "title": "前热刺球探：热刺一月锋线目标有三人 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93aWhFUjlNZmZTb3Z2WGdZa1JScTFxYXJ1ZUhaM3VSMmQ0MS12bnJhWThpazlTSElQWkdaaVJnaUJJN29HWU4taUY0dW9hUmY4S0hNMm1wQQ?oc=5",
+      "summary": "前热刺球探：热刺一月锋线目标有三人&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-05T21:32:00+00:00",
+      "source": "Google News 中文",
+      "lang": "zh",
+      "category": "general",
       "starred": false
     },
     {
@@ -630,12 +685,23 @@
       "starred": false
     },
     {
-      "id": "913be41b480d",
-      "title": "曼联考虑先租后买理查利森，热刺关系已破裂_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhVTkwTzdsNmZwUEU3REZHVnF3VDl3THBrdU03T2h5bjIyOVhpcXl4VE1RWlhjMGM4NDk0QXJNNmZKbGxHa1YxVWR3dzhRQQ?oc=5",
-      "summary": "曼联考虑先租后买理查利森，热刺关系已破裂_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-05T15:52:00+00:00",
+      "id": "30b8402e309e",
+      "title": "英媒：热刺和埃弗顿加入罗森博格20岁前锋基亚卡争夺战 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3aVpMQ2psSWtUM2MxdmlTU2plajFMczNSQ2lxV19UbjYwcDNUWkt4eERzUXpTQnhvZnkzS1JkM3E4bGRuWWs3Q1ZPQWFKcWE3aHZUdDhNVQ?oc=5",
+      "summary": "英媒：热刺和埃弗顿加入罗森博格20岁前锋基亚卡争夺战&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-05T20:35:00+00:00",
       "source": "转会动态",
+      "lang": "zh",
+      "category": "general",
+      "starred": false
+    },
+    {
+      "id": "e80af7c1f0f6",
+      "title": "记者：热刺或是目前英格兰第四好的球队 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iWVpyaEotd2EzSnJpcE93Y1pvLWVyZkhDU3ZoaUpJb0lXaWpCQVJZbFF1YktjcFRhMnFtd05PUjFrdTBTSzFjVUx1T256TGJrSkk0N1lIdw?oc=5",
+      "summary": "记者：热刺或是目前英格兰第四好的球队&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-05T17:27:00+00:00",
+      "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
       "starred": false
@@ -685,17 +751,6 @@
       "starred": false
     },
     {
-      "id": "84516611253d",
-      "title": "Preview: Tottenham Hotspur v Arsenal - Arsenal.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM01OUTF2dE1ReXVURWpPMEpBaGpjVUphcC1CZUZnTS1Vd3A3TDdxUFI3TWlqeVVwMmV2bG13bHRYTlgwTm5hVmg4ZHI2ZVNobDlWdWtmMmNlaTJtR3dTMGV0ZnVPQUVzRi1aY1ZneEtZQV85dDI3US0xcU1meENqV1M5bw?oc=5",
-      "summary": "Preview: Tottenham Hotspur v Arsenal&nbsp;&nbsp;Arsenal.com",
-      "published": "2026-12-05T06:11:24+00:00",
-      "source": "Google News EN",
-      "lang": "en",
-      "category": "match",
-      "starred": false
-    },
-    {
       "id": "6e3a2d16cc34",
       "title": "桑德兰正式报价前热刺前锋帕罗特_足球新闻 - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56NWd5dnpJczZ3eGpTcnV1clFXci0wUEZYdkNlOXVOSXhpWHItem9qbHl2MVlxNHV0Z3BEcjcxNkVDTmJBMEFIbVFDdzJVdw?oc=5",
@@ -703,28 +758,6 @@
       "published": "2026-12-04T23:18:00+00:00",
       "source": "转会动态",
       "lang": "zh",
-      "category": "transfer",
-      "starred": false
-    },
-    {
-      "id": "c78cffb49a17",
-      "title": "Roberto De Zerbi makes Tottenham transfer claim as North London derby nears - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSmZjamR4TnpPalozVUlsWnRoSXRIQlpkYnNaRWRqdm5YcG9FaXdlRkI0WU1tczk3bF8tcFN0WHZPbHEtdXpqUEFNbzhRb3pYTmloZTFJNko4UHRiOGhIaXpEMS1Va2ZBLUpaQnhIeUs5WmhQMVQ3ekROb0h0VkJNVGlEVmNaQndDVlU1VDljS3RyX0VBTlkxS3dn?oc=5",
-      "summary": "Roberto De Zerbi makes Tottenham transfer claim as North London derby nears&nbsp;&nbsp;Yahoo Sports",
-      "published": "2026-12-04T23:02:16+00:00",
-      "source": "Transfer News",
-      "lang": "en",
-      "category": "transfer",
-      "starred": false
-    },
-    {
-      "id": "1d3da8e2ed31",
-      "title": "'We have to' - Roberto De Zerbi makes January Tottenham transfer admission - Football London",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUN6TjBQOW9qWFB5Q2ZxYUpjRFRyeGViakJEMm9VclJLZnhOb0t6OWJmeTlob3YtZDM1WDJKQmE1RUdTRlRRWm53aVIzQ1R6Vk5PcWxsaFluejloQUVnemkyeFRkUFh2TFBOYkNBTjJmOEpSSDZhNnBZYm5MUDZZd3FzNkxWZGFLaHhEZU1R?oc=5",
-      "summary": "'We have to' - Roberto De Zerbi makes January Tottenham transfer admission&nbsp;&nbsp;Football London",
-      "published": "2026-12-04T22:34:05+00:00",
-      "source": "Transfer News",
-      "lang": "en",
       "category": "transfer",
       "starred": false
     },
@@ -748,17 +781,6 @@
       "source": "Google News EN",
       "lang": "en",
       "category": "match",
-      "starred": false
-    },
-    {
-      "id": "a422be4a4e5b",
-      "title": "英媒：热刺在签回兰克希尔的竞争中占优 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqb2NDd3phek1QOFctaFRMRl9ES1lNcXR4d2J0ZE5PMmhCbGVLeDRtM1R0T3pMMnJCX0NpOTJOZW9DOGNfb1hpNnRLVFZuajByRTNwdlEzWQ?oc=5",
-      "summary": "英媒：热刺在签回兰克希尔的竞争中占优&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-04T13:23:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
       "starred": false
     },
     {
@@ -795,23 +817,23 @@
       "starred": false
     },
     {
-      "id": "0fcb4d0ff0ac",
-      "title": "皇家邮政发行纪念邮票 热刺等五家俱乐部入选_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IcmFmbVcwcjZkazhIZ0tRcXE2RXFRUUNvWTkwb2xPM3FEXzBtTk94b19QOTRqMEdadG52Rk5vaW9lVmI3a3VvZjFXak1CZw?oc=5",
-      "summary": "皇家邮政发行纪念邮票 热刺等五家俱乐部入选_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-04T07:22:00+00:00",
+      "id": "a56349999945",
+      "title": "热刺三将身价上涨：范德芬、威廉姆斯-巴内特、金斯基_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hR1pfVFhEdXNORFpHQUQySmFkSmpiNHEzd2JsbUFfNG41NWUzQ0RxN2FGb2tZbUJMaFZNaER0ZV9RV2tUYzFKM0c1NURWZw?oc=5",
+      "summary": "热刺三将身价上涨：范德芬、威廉姆斯-巴内特、金斯基_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-04T09:35:00+00:00",
       "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
       "starred": false
     },
     {
-      "id": "10f63745e896",
-      "title": "博主：里沙利松是真的想离开热刺，甚至都被推荐到了中超 - 企鹅体育",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6SHlwR08wclAtQTAyZlBhLW5YbHhVZUJmdUE3ZzVWYzVnS2EtX3FMX2tncWEwdHE3LXNQQTRrbUF0Um1IVG9JQ0tPbjNITkdkdDlSa3FiOW0yS3dXdS04SA?oc=5",
-      "summary": "博主：里沙利松是真的想离开热刺，甚至都被推荐到了中超&nbsp;&nbsp;企鹅体育",
-      "published": "2026-12-04T02:51:01+00:00",
-      "source": "转会动态",
+      "id": "0fcb4d0ff0ac",
+      "title": "皇家邮政发行纪念邮票 热刺等五家俱乐部入选_足球新闻 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IcmFmbVcwcjZkazhIZ0tRcXE2RXFRUUNvWTkwb2xPM3FEXzBtTk94b19QOTRqMEdadG52Rk5vaW9lVmI3a3VvZjFXak1CZw?oc=5",
+      "summary": "皇家邮政发行纪念邮票 热刺等五家俱乐部入选_足球新闻&nbsp;&nbsp;懂球帝",
+      "published": "2026-12-04T07:22:00+00:00",
+      "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
       "starred": false
@@ -833,7 +855,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iaWJPQzJ6T3NCc1Axd3FBLTl2RnByaGF3d2REa2hRZmRsbF9LOFhERktTaW5PcTRzUkhnOEQxS0UydldGNVpyYUxYV29Vdw?oc=5",
       "summary": "孙兴慜旧合同未申报 热刺遭英足总调查_足球新闻&nbsp;&nbsp;懂球帝",
       "published": "2026-12-04T02:05:00+00:00",
-      "source": "转会动态",
+      "source": "Google News 中文",
       "lang": "zh",
       "category": "general",
       "starred": false
@@ -847,17 +869,6 @@
       "source": "The Guardian",
       "lang": "en",
       "category": "match",
-      "starred": false
-    },
-    {
-      "id": "30bbe2d4f73a",
-      "title": "英媒曝孙兴慜转会热刺涉秘密商业合同_足球新闻 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pWjFpYzJXeF9Zb1c4UjVWbURBdkQ5em9JMkxPdkhHMkJfSWZwOTFFbXJaenRGb2JkcElHVXFrcFZ5eDBRY3ZwRlpHdEpfdw?oc=5",
-      "summary": "英媒曝孙兴慜转会热刺涉秘密商业合同_足球新闻&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-03T23:33:00+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "transfer",
       "starred": false
     },
     {
@@ -891,6 +902,17 @@
       "source": "The Guardian",
       "lang": "en",
       "category": "match",
+      "starred": false
+    },
+    {
+      "id": "6ab16d4da752",
+      "title": "Tottenham Hotspur 1-1 Fulham: honors even against the Cottagers - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJMb1NPVVFUMU42V1ZGWmRTQ2w1UVdpYlhiRjFSMVVKSWxYa1VMOUJ4N3ZFc3NsLWI2TmdyVkxwQkQ4bG0zM2pyNGk1elZWVUk1QURlZlpVbktaNWc1XzRrcUNzR3hxbGxJaTdqYTM3LVRlejlBZHdGaW5yNUdPM2NQTklzT0VoWjBYbw?oc=5",
+      "summary": "Tottenham Hotspur 1-1 Fulham: honors even against the Cottagers&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-03T21:58:01+00:00",
+      "source": "Google News EN",
+      "lang": "en",
+      "category": "general",
       "starred": false
     },
     {
@@ -960,22 +982,22 @@
       "starred": false
     },
     {
-      "id": "df1a8eaecd92",
-      "title": "每体：巴萨冬窗难以引进波罗，热刺要价高达8000万欧元 - 企鹅体育",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zanZfTzZlbnA3ZXotckNFM2lRbDAwVlhYb2tqMFBJYkY5QTNPdWpfdC1aWEFiVVppWU5ZN1lsLU9uVEZwU3dSYmh1QWhRZUdqWVhXRGhQZzV0VkQ3LU5Ibg?oc=5",
-      "summary": "每体：巴萨冬窗难以引进波罗，热刺要价高达8000万欧元&nbsp;&nbsp;企鹅体育",
-      "published": "2026-12-03T12:49:37+00:00",
-      "source": "转会动态",
-      "lang": "zh",
-      "category": "transfer",
+      "id": "76595ecbaafd",
+      "title": "Tottenham Hotspur vs. Fulham Premier League Preview - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQal9ET290VDlzQnB5WUtaaktTVnNJNzBodnVjT0NHaU9KRXpoLVUtWFFNQmF5Z0NmS1hMNzJDZDNIUm9uQnVnUGxaX3o4a0UxZ1JQNk5ycVZEOWw5VmJQbEFyNVRFeVlfVlNhRHZtaHlneFdXMnlKQUVlNHR5NGFqV1YtdHo3b1dmOGRZc0djbGpRNlBuTVE?oc=5",
+      "summary": "Tottenham Hotspur vs. Fulham Premier League Preview&nbsp;&nbsp;Yahoo Sports",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "Google News EN",
+      "lang": "en",
+      "category": "match",
       "starred": false
     },
     {
-      "id": "feda08bc8725",
-      "title": "Tottenham 2027 Transfer DealSheet: Can they sign a striker in January? What about a left-back? - The Athletic - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUZ3bTBqWnB4LXdPeE9LMTBLZTRGTExyWnJYOU9wU3dwc3oxakZ4cjdDbTIybmpWVVBBcndLNkhma2VLQUdqNGlZNUdMY0pwRFctVW9LZUViWG04ampLVHNSdjg5UE1CS0FUV2ttTm93ZEVfdEV2WkgycEUwTm5EZl9TNkswT2tIc05uNFF5YWlJbVYt?oc=5",
-      "summary": "Tottenham 2027 Transfer DealSheet: Can they sign a striker in January? What about a left-back? - The Athletic&nbsp;&nbsp;The New York Times",
-      "published": "2026-12-03T08:00:00+00:00",
+      "id": "8f7e4f791648",
+      "title": "Relegation battle to Champions League!? Tottenham turnaround target as ex-Spurs star questions some big-money transfer decisions - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnZYVXhmVncyZXpzbFBCMW45eXpTRzFPeDM1YmpRSWJxZWVPdno4d0VmWjhPa1RTZENwaldMUE1LUExUaGZQMmFhcEl1M284SjBNREw0OWNRR1hBeXhYYzFCbEJwQzA4dGtHQ3ktcFBLdXFWZzlyUmx4bDdCeldTRFNfbjhCdS1pWmdoSjJtbDhFSTMtWWVQSEZ5dDMzM1pMeldyOVpBYU05U25qRVhOVzVnMk5rNWdFV0ZzVk80aHhRaGp0NUozVw?oc=5",
+      "summary": "Relegation battle to Champions League!? Tottenham turnaround target as ex-Spurs star questions some big-money transfer decisions&nbsp;&nbsp;Goal.com",
+      "published": "2026-12-03T10:59:00+00:00",
       "source": "Transfer News",
       "lang": "en",
       "category": "transfer",
@@ -1010,6 +1032,17 @@
       "summary": "Sign up now! Sign up now! Sign up now? Sign up now!At 7.15pm on Saturday 10 October, Manchester United were 1-0 up against the 10 players – the 10 eejits more like – of Tottenham Hotspur. United were heading for their 27th victory over Spurs at Old Trafford in the last 30 years, an entirely predicta",
       "published": "2026-12-02T15:00:57+00:00",
       "source": "The Guardian",
+      "lang": "en",
+      "category": "transfer",
+      "starred": false
+    },
+    {
+      "id": "2e07080596e7",
+      "title": "Tottenham Hotspur: Richarlison transfer links not Roberto De Zerbi's business - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvS1ZpVlM3dWJodW8xWWk1T1loanJaa2ZfcHlXLTB2ZlJ5Tm1EMm41NE1LREYxT3FnTVRjUmlKN2Z3Ym1Ga0lyaFNVekJ6dmw3TGlHNHFCaWlVVzRhUUNvcTA3MmROQQ?oc=5",
+      "summary": "Tottenham Hotspur: Richarlison transfer links not Roberto De Zerbi's business&nbsp;&nbsp;BBC",
+      "published": "2026-12-02T14:33:38+00:00",
+      "source": "Transfer News",
       "lang": "en",
       "category": "transfer",
       "starred": false
@@ -1064,39 +1097,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFhQaVlBbzRnUzJMZzJ4QnN0bVFMN0gtS2M1NkpwTmlSblA4dVFoX1B6NGVPV0RJU2RoX0VqZmx2V2R3UktDWGFYQU9rV3lKZm00WXNrX3l5bmFiYmJBSlc2OTBheDJldnFUU0VOMk85cThiNWdNZWRvUmxGbmdNSkVIUlJ3MzVkM3ZGUTRGcDI?oc=5",
       "summary": "3 Tottenham loan moves that are becoming January headaches&nbsp;&nbsp;Yahoo Sports",
       "published": "2026-12-02T09:09:00+00:00",
-      "source": "Transfer News",
-      "lang": "en",
-      "category": "transfer",
-      "starred": false
-    },
-    {
-      "id": "7f3b0b90ef0a",
-      "title": "Spurs transfer priority clear as De Zerbi eyes three or four signings - London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5Qb19FeFlNeXducFEtVXdsd1Vwa3hyS1pvTU52ZUNMRGZ6aWotT0lqTVRJOWNubTZja1dGUHlhMEZURk1sUXpuZkNrcHFfMjBUQ3lTMkN4eU1Pb3h5NlBncFA3NDViX0hMa1JQLVE5RE5fa0ZzUGVDbmplVGtYV2ZLNGhja01hM25SUXEzXzdnNXlzSjBOVTJpTUY?oc=5",
-      "summary": "Spurs transfer priority clear as De Zerbi eyes three or four signings&nbsp;&nbsp;London Evening Standard",
-      "published": "2026-12-02T08:02:29+00:00",
-      "source": "Transfer News",
-      "lang": "en",
-      "category": "transfer",
-      "starred": false
-    },
-    {
-      "id": "eed55cbff95b",
-      "title": "范赫克是孙兴慜之后热刺最佳引援 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhN0JnVmlCZkZYeUNOaF9SaUhnWUw1RUc2N1FXZjk4MUdSbl8yZWJSZGFpd1hkSHZhNVdVWWpya2JyeDgxZndLaVVaX1JvSENXY2Q4SzdKbw?oc=5",
-      "summary": "范赫克是孙兴慜之后热刺最佳引援&nbsp;&nbsp;懂球帝",
-      "published": "2026-12-02T00:43:00+00:00",
-      "source": "Google News 中文",
-      "lang": "zh",
-      "category": "general",
-      "starred": false
-    },
-    {
-      "id": "0064d7f0e8bd",
-      "title": "Richarlison Transfer: Three Premier League Clubs Eye Tottenham Forward - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3NReVE1LTk4LTNRcmw4VU5EOENFMFdMQzlpeEF1X2o0ODYzTmlrNzJWbTVMaXRULXhkdm5zN2hNYTJLakx6VW42aEJWaFZpaVhxcHFCNnNuckNJSWJjS0QwcW9SR3NJV0JXcE8wVHg4aXZ0aV8yR0ptUERjWWRpaFRXUDIxY3F1dHN6ZHduRm5lY1NfaDRFTk1oa25nZw?oc=5",
-      "summary": "Richarlison Transfer: Three Premier League Clubs Eye Tottenham Forward&nbsp;&nbsp;Yahoo Sports",
-      "published": "2026-12-01T19:29:02+00:00",
       "source": "Transfer News",
       "lang": "en",
       "category": "transfer",
