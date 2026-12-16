@@ -1,7 +1,7 @@
 {
   "competition": "Premier League",
   "season": "2026/27",
-  "updated_at": "2026-12-15T19:12:36.355810+00:00",
+  "updated_at": "2026-12-16T11:32:12.636840+00:00",
   "note": "示意数据 — 在 GitHub Secrets 配置 FOOTBALL_DATA_API_KEY 后自动拉取真实积分榜",
   "table": [
     {
